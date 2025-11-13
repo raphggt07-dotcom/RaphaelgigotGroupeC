@@ -1,0 +1,33 @@
+.bloc {
+color: black;
+background-color: white;
+}
+
+.dark-mode {
+background-color: black ;
+color: white;
+}
+
+.dark-mode .presentation-contenu {
+background-color: rgb(44, 44, 51);
+color: white;
+}
+
+.dark-mode .division,
+.dark-mode .division2,
+.dark-mode .division3,
+.dark-mode .division4,
+.dark-mode .division5,
+.dark-mode .division6 {
+background-color: darkgray;
+color: white;
+}
+
+.dark-mode .lien,
+.dark-mode .lien2 {
+color: white;
+}
+
+.dark-mode p {
+color: white;
+}
